@@ -1,19 +1,21 @@
-# settlewise-ai
-AI-powered expense management platform using ML, NLP, and GenAI for smart bill splitting, predictive analytics, and financial insights
-
-
 # SettleWise AI
+
 ### Smart Expense Sharing & Financial Intelligence Platform
 
+AI-powered expense management platform using ML, NLP, and GenAI for smart bill splitting, predictive analytics, and financial insights.
+
 ## 1. Project Overview
+
 SettleWise AI is an AI-powered group expense management platform inspired by applications like Splitwise. It helps friends, roommates, colleagues, and travel groups manage shared expenses, split bills, track balances, and settle debts efficiently.
 
 The platform combines traditional expense management with NLP, Machine Learning, and Generative AI to make expense tracking smarter and easier.
 
 ## 2. Problem Statement
+
 When people share expenses, tracking who paid, who owes money, and how much each member should contribute becomes difficult.
 
 Common problems include:
+
 - Manual expense calculations.
 - Confusion about who owes whom.
 - Difficulty tracking multiple group expenses.
@@ -25,6 +27,7 @@ Common problems include:
 ## 3. Key Features
 
 ### Core Features
+
 - User Registration and Login
 - Create and Manage Groups
 - Invite Group Members
@@ -37,6 +40,7 @@ Common problems include:
 - Expense Dashboard and Analytics
 
 ### AI/ML Features
+
 - NLP-based Natural Language Expense Entry
 - Automatic Expense Category Prediction
 - Spending Anomaly Detection
@@ -133,26 +137,28 @@ SettleWise-AI/
 ## 7. Local Development Setup
 
 ### Prerequisites
+
 - Python 3.11+
 - Node.js and npm
 - PostgreSQL
 - Git
-- VS Code
+- Visual Studio Code
 
 ### Backend Setup
 
 ```bash
 cd backend
-
 python -m venv venv
 ```
 
-Windows:
+**Windows:**
 
 ```bash
 venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
+Configure your PostgreSQL database and backend `.env` file before starting the server.
 
 Start backend:
 
@@ -160,9 +166,8 @@ Start backend:
 uvicorn app.main:app --reload
 ```
 
-Backend URL: `http://127.0.0.1:8000`
-
-API Documentation: `http://127.0.0.1:8000/docs`
+- Backend URL: http://127.0.0.1:8000
+- API Documentation: http://127.0.0.1:8000/docs
 
 ### Frontend Setup
 
@@ -172,19 +177,31 @@ npm install
 npm run dev
 ```
 
-Frontend URL: `http://localhost:5173`
+- Frontend URL: http://localhost:5173
 
 ### Database
+
 Create a PostgreSQL database and configure its connection string in the backend `.env` file. Use `.env.example` as the configuration template.
 
 ## 8. Team Collaboration
 
-- Frontend Development – React.js and Tailwind CSS
-- Backend Development – FastAPI and API integration
-- AI/ML Development – NLP, ML models, GenAI and OCR
-- Database, Testing and Deployment – PostgreSQL, testing and Docker
+- **Frontend Development:** React.js and Tailwind CSS
+- **Backend Development:** FastAPI and API integration
+- **AI/ML Development:** NLP, ML models, GenAI and OCR
+- **Database, Testing and Deployment:** PostgreSQL, testing and Docker
 
 All team members will work on separate feature branches and integrate changes through pull requests.
+
+### Git Branch Strategy
+
+- `main` – Stable and production-ready code.
+- `dev` – Main development and integration branch.
+- `feature/frontend` – Frontend development.
+- `feature/backend` – Backend development.
+- `feature/ai-ml` – AI/ML development.
+- `feature/database` – Database and related development.
+
+All feature branches should be merged into `dev` through Pull Requests after review and testing.
 
 ## 9. Development Roadmap
 
@@ -203,6 +220,10 @@ All team members will work on separate feature branches and integrate changes th
 
 To build a reliable, scalable and intelligent expense-sharing platform that reduces manual calculations, simplifies group settlements, and uses AI/ML to provide meaningful financial insights.
 
-**Project Name:** SettleWise AI  
-**Category:** Full Stack Development + Artificial Intelligence + Machine Learning  
+---
+
+**Project Name:** SettleWise AI
+
+**Category:** Full Stack Development + Artificial Intelligence + Machine Learning + Generative AI
+
 **Architecture:** Frontend + Backend + AI/ML Engine
