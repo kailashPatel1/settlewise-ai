@@ -221,9 +221,10 @@ All feature branches should be merged into `dev` through Pull Requests after rev
 To build a reliable, scalable and intelligent expense-sharing platform that reduces manual calculations, simplifies group settlements, and uses AI/ML to provide meaningful financial insights.
 
 ---
-
 **Project Name:** SettleWise AI
 
 **Category:** Full Stack Development + Artificial Intelligence + Machine Learning + Generative AI
 
 **Architecture:** Frontend + Backend + AI/ML Engine
+
+
