@@ -134,16 +134,7 @@ SettleWise-AI/
 7. NLP and ML features provide intelligent expense insights.
 8. The final-stage AI assistant answers financial questions using verified backend data.
 
-## 7. Local Development Setup
-
-### Prerequisites
-
-- Python 3.11+
-- Node.js and npm
-- PostgreSQL
-- Git
-- Visual Studio Code
-
+## 7. Local Development Setus
 ### Backend Setup
 
 ```bash
