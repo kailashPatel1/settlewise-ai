@@ -217,5 +217,3 @@ To build a reliable, scalable and intelligent expense-sharing platform that redu
 **Category:** Full Stack Development + Artificial Intelligence + Machine Learning + Generative AI
 
 **Architecture:** Frontend + Backend + AI/ML Engine
-
-
