@@ -222,14 +222,3 @@ To build a reliable, scalable and intelligent expense-sharing platform that redu
 
 
 
-
-
-
-
-
-
-
-
-
-
-by : KP
